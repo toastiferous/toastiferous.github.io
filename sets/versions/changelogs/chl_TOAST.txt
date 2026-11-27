@@ -1,4 +1,103 @@
-﻿VERSION 30 CHANGELOG
+﻿VERSION 31 CHANGELOG
+====================
+
+Princess Leia Organa added.
+Tails, Miles Prower added.
+Selene Gallio added.
+Force Captain Catra added.
+Mortal Kombat added.
+Sink Into the River added.
+Journey to the Centre of the Earth added.
+
+Princess Leia removed.
+Darth Maul removed.
+Winds of Rust and Atrophy removed.
+Marceline, the Vampire Queen removed.
+Zaladane, Empress of the Savage Land removed.
+Miles Prower removed.
+Eric Brooks, Blade removed.
+
+Midnight over Sanctaphrax
+rules_text: Escalate {U}
+Choose one or more —
+• Return target spell to its owner's hand.
+• Return target nonland permanent to its owner's hand.
+• Draw a card. => Escalate {U}
+Choose one or more —
+• Return target spell to its owner's hand.
+• Return target creature to its owner's hand.
+• Draw a card.
+
+Lloyd, Master of Green
+rules_text: Ninjutsu {1}{G} [i]({1}{G}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and attacking.)[/i]
+Whenever Lloyd deals combat damage to a player, return target land card from your graveyard to your hand. => Ninjutsu {G} [i]({G}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and attacking.)[/i]
+Whenever Lloyd deals combat damage to a player, return target land card from your graveyard to your hand.
+
+Warp Coin
+rules_text: {T}: Add one mana of any color.
+Warp {0} [i](You may cast this card from your hand for its warp cost. Exile this creature at the beginning of the next end step, then you may cast it from exile on a later turn.)[/i] => {T}: Add one mana of any color.
+Warp {0} [i](You may cast this card from your hand for its warp cost. Exile this artifact at the beginning of the next end step, then you may cast it from exile on a later turn.)[/i]
+
+Elderstahl, Twilight of the Gods
+rules_text: When Elderstahl, Twilight of the Gods enters and whenever equipped creature deals combat damage to a player, destroy up to one target nonland permanent.
+Equipped creature has deathtouch and lifelink.
+Equip {5} => When Elderstahl, Twilight of the Gods enters, destroy up to one target nonland permanent.
+Equipped creature gets +1/+1 and has deathtouch and lifelink.
+Equip {2}
+
+There Is No Escape
+rules_text: Destroy target creature with mana value 3 or less.
+{2}{B}{B}, Exile There Is No Escape and two other cards from your graveyard: Return target creature card with mana value 3 or less from your graveyard to the battlefield. Activate only as a sorcery. => Exile target creature with mana value 3 or less.
+{2}{B}{B}, Exile There Is No Escape and two other cards from your graveyard: Return target creature card with mana value 3 or less from your graveyard to the battlefield. Activate only as a sorcery.
+
+Shoot First
+rules_text: Split second [i](As long as this spell is on the stack, players can't cast spells or activate abilities that aren't mana abilities.)[/i]
+Target creature you control gets +1/+0 until end of turn. It deals damage equal to its power to up to one other target creature. => Split second [i](As long as this spell is on the stack, players can't cast spells or activate abilities that aren't mana abilities.)[/i]
+Target creature you control deals damage equal to its power to up to one other target creature or planeswalker.
+
+The White Palace
+rules_text: The White Palace enters tapped unless you control a basic land.
+{T}: Add {W}.
+{2}{W}, {T}: Return target creature you control to its owner's hand. => The White Palace enters tapped unless you control a basic land.
+{T}: Add {W}.
+{1}{W}, {T}: Return target creature you control to its owner's hand.
+
+Laura Kinney, Wolverine
+rules_text: Increment [i](Whenever you cast a spell, if the amount of mana you spent is greater than this creature's power or toughness, put a +1/+1 counter on this creature.)[/i]
+Remove two +1/+1 counters from Laura Kinney, Wolverine: She gains indestructible until end of turn. => Increment [i](Whenever you cast a spell, if the amount of mana you spent is greater than this creature's power or toughness, put a +1/+1 counter on this creature.)[/i]
+Remove two +1/+1 counters from Laura Kinney, Wolverine: She gains hexproof and indestructible until end of turn.
+artist: Emanuela Lupacchino, Rachelle Rosenberg => Simone Di Meo
+
+King Thorin Oakenshield
+
+Adora, Princess of Power
+cost: {1}{W} => {1}{W}{W}
+
+Harleen Quinzel
+rules_text: Harleen Quinzel enters prepared. [i](While it's prepared, you may cast a copy of its spell. Doing so unprepares it.)[/i]
+Whenever you discard a card, put a +1/+1 counter on Harleen Quinzel. => Harleen Quinzel enters prepared. [i](While it's prepared, you may cast a copy of its spell. Doing so unprepares it.)[/i]
+Whenever you discard one or more cards, put a +1/+1 counter on Harleen Quinzel.
+
+Starlight Bolt
+flavor_text: [i]“The future is now, old man!”[/i] => [i]“The future is now, old man!”
+—Friedrich French[/i]
+
+Air Destroyer Goliath
+
+Gathering at Fourtrees
+flavor_text: [i]Below, in the dazzling sunlight, stood four enormous oaks, their dark green crowns reaching almost to the top of the steep slope.[/i] => [i]The clouds had cleared, and the wind had dropped. Below stood four enormous oaks, their dark green crowns reaching almost to the top of the steep slope.[/i]
+
+Garokk, The Petrified Man
+type: Legendary Creature — God => Token Legendary Creature — God
+pt: 5/5 => 4/4
+
+Sebastion Gilberti, Bastion
+rules_text: Whenever Sebastion Gilberti enters or you draw your second card each turn, create a 1/1 colorless Robot creature token with flying.
+Exhaust — {10}: Draw four cards. This ability costs {1} less to activate for each artifact you control. [i](Activate each exhaust ability only once.)[/i] => Whenever Sebastion Gilberti enters or you draw your second card each turn, create a 1/1 colorless Robot artifact creature token with flying.
+Exhaust — {10}: Draw four cards. This ability costs {1} less to activate for each artifact you control. [i](Activate each exhaust ability only once.)[/i]
+
+
+VERSION 30 CHANGELOG
 ====================
 
 
