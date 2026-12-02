@@ -5,7 +5,7 @@
 			<name>TOAST</name>
 			<longname>Toast Crossover Cube</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-11-27</releasedate>
+			<releasedate>2026-12-01</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -328,7 +328,7 @@ Landfall — Whenever a land you control enters, create a 1/1 green Faerie creat
 		</card>
 		<card>
 			<name>Midnight over Sanctaphrax</name>
-			<text>Escalate {U}
+			<text>Escalate {U} (Pay this cost for each mode chosen beyond the first.)
 Choose one or more —
 • Return target spell to its owner&apos;s hand.
 • Return target creature to its owner&apos;s hand.
@@ -368,7 +368,7 @@ Whenever Cloud Wolf becomes tapped, create two Powerstone tokens. (They&apos;re 
 		<card>
 			<name>Princess Leia Organa</name>
 			<text>At the beginning of combat on your turn, put a +1/+1 counter on target creature you control. Whenever that creature deals combat damage to a player this turn, create a 1/1 white Rebel creature token with vigilance.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/19.png" num="29">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/19.png" num="30">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1089,9 +1089,9 @@ Whenever you draw a card, amass Skeletons 1. (Put a +1/+1 counter on an Army you
 		<card>
 			<name>The Regent</name>
 			<text>Flash
-When The Regent enters, he deals 20 damage to up to one target tapped creature.
+When The Regent enters, he deals 12 damage to up to one target tapped creature.
 Whenever you cast a noncreature spell, create a 1/1 colorless Minion artifact creature token.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/59.png" num="31">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/59.png" num="32">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1109,7 +1109,7 @@ Whenever you cast a noncreature spell, create a 1/1 colorless Minion artifact cr
 		<card>
 			<name>Streex, Street Shark</name>
 			<text>Whenever Streex, Street Shark enters or attacks, each player gets three rad counters.
-{1}, Exile three cards from your graveyard: Streex becomes a land with &quot;{T}: Add {C}&quot; until end of turn. Activate only once each turn.</text>
+{1}, Exile three cards from your graveyard: Streex becomes a land with &quot;{T}: Add {C}&quot; until end of turn. Activate only outside of combat.</text>
 			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/60.png" num="264">TOAST</set>
 			<prop>
 				<layout>normal</layout>
@@ -1439,7 +1439,7 @@ At the beginning of your end step, if there are twenty or fewer cards in your li
 			<name>Pearl</name>
 			<text>Vigilance
 {T}: Add {W}. Spend this mana only to cast an Equipment spell or activate an ability of an Equipment.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/78.png" num="26">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/78.png" num="27">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1532,7 +1532,7 @@ Pack Tactics — Whenever Sharp Fangs Behind the Leaves attacks, if you attacked
 			<text>Flash
 Flying
 Whenever Sun-Bright Whirlwind enters or attacks, you may return a permanent you control to its owner&apos;s hand.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/83.png" num="37">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/83.png" num="38">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2357,7 +2357,7 @@ When Luau LePunch dies, you gain 3 life.</text>
 			<name>Elderstahl, Twilight of the Gods</name>
 			<text>When Elderstahl, Twilight of the Gods enters, destroy up to one target nonland permanent.
 Equipped creature gets +1/+1 and has deathtouch and lifelink.
-Equip {2}</text>
+Equip {3}</text>
 			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/129.png" num="232">TOAST</set>
 			<prop>
 				<layout>normal</layout>
@@ -2395,7 +2395,7 @@ Whenever Beta Ray Bill enters or attacks, you may attach an Equipment you contro
 			<text>Flash
 When Roma enters, return any number of target creature cards with total mana value 4 or less from your graveyard to the battlefield.
 When Roma attacks, put a +1/+1 counter on each creature you control.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/131.png" num="32">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/131.png" num="33">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2448,7 +2448,7 @@ At the beginning of each player&apos;s end step, draw a card if that player cast
 		<card>
 			<name>Sam Guthrie, Cannonball</name>
 			<text>You may exert Sam Guthrie, Cannonball as he attacks. When you do, he gets +1/+1 and gains flying and indestructible until end of turn. (An exerted creature won&apos;t untap during your next untap step.)</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/134.png" num="33">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/134.png" num="34">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2750,7 +2750,7 @@ Ward—Pay 4 life. (Whenever this creature becomes the target of a spell or abil
 			<name>Proconsul H. L. Ravilla</name>
 			<text>{2}{W}: Create a 1/1 white Soldier creature token.
 {3}{W}{W}: Create a Glorious Anthem token. (It&apos;s a {1}{W}{W} enchantment with &quot;Creatures you control get +1/+1.&quot;)</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/151.png" num="30">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/151.png" num="31">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3353,7 +3353,7 @@ Draw a card.</text>
 			<text>Choose one —
 • Shield Bash deals 3 damage to target attacking or blocking creature.
 • Put a shield counter on target creature. (If it would be dealt damage or destroyed, remove a shield counter from it instead.)</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/185.png" num="34">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/185.png" num="35">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3742,7 +3742,7 @@ Cycling {G}</text>
 			<text>Enchant creature you control
 When this Aura enters, exile target nonland permanent an opponent controls until this Aura leaves the battlefield.
 Discard a card: Enchanted creature phases out. It can&apos;t phase in.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/208.png" num="24">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/208.png" num="25">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3846,7 +3846,7 @@ Whenever Paul Muad&apos;Dib Atreides attacks, if his power is 3 or greater, crea
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>Somewhere Over The Rainbow</name>
+			<name>Somewhere Over the Rainbow</name>
 			<text>Sacrifice a land. If you do, create a tapped colorless land token named Everywhere that is every basic land type. 
 Draw a card.</text>
 			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/214.png" num="215">TOAST</set>
@@ -4326,7 +4326,7 @@ Whenever a player sacrifices a permanent, put a +1/+1 counter on The Blood-Red G
 			<name>Po, the Dragon Warrior</name>
 			<text>Flash
 Whenever another creature you control enters, choose a counter that Po doesn&apos;t have on it from among flying, first strike, lifelink, and vigilance. Put a counter of that kind on Po. If you can&apos;t, he becomes a 5/5 Dragon Spirit in addition to his other types.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/241.png" num="28">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/241.png" num="29">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4725,7 +4725,7 @@ Create a tapped Treasure token.</text>
 			<text>Create a 1/1 white Soldier creature token.
 Flashback {W} (You may cast this card from your graveyard for its flashback cost. Then exile it.)
 You may cast this spell from exile for {W}. If you do, shuffle it into your library as it resolves.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/265.png" num="25">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/265.png" num="26">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4743,7 +4743,7 @@ You may cast this spell from exile for {W}. If you do, shuffle it into your libr
 			<name>Phantom Zone Projector</name>
 			<text>When this artifact enters, exile up to one target creature until it leaves the battlefield.
 {2}, Sacrifice this artifact: Draw a card.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/266.png" num="27">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/266.png" num="28">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5337,7 +5337,7 @@ Return target artifact or creature card from your graveyard to your hand.</text>
 		<card>
 			<name>Starlight Bolt</name>
 			<text>Starlight Bolt deals 3 damage to target attacking or blocking creature. You gain life equal to the excess damage dealt this way.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/296.png" num="36">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/296.png" num="37">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5373,7 +5373,7 @@ When this creature enters, return up to three target land cards from your gravey
 			<name>Spirited Away</name>
 			<text>When this enchantment enters, exile target nonland permanent an opponent controls until it leaves the battlefield.
 Spiritcycling {2} ({2}, Discard this card: Search your library for a Spirit card, reveal it, put it into your hand, then shuffle.)</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/298.png" num="35">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/298.png" num="36">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5423,8 +5423,8 @@ When The Sorceress Yubaba enters, gain control of target creature. It has no nam
 		</card>
 		<card>
 			<name>Air Destroyer Goliath // Seek Laputa</name>
-			<text>Flying, trample
-When Air Destroyer Goliath enters, you gain 7 life.
+			<text>Flying
+When Air Destroyer Goliath enters, create a 3/3 colorless Vehicle artifact token with flying and crew 1 and a 1/1 white Soldier creature token.
 Crew 3
 
 ---
@@ -5436,12 +5436,14 @@ Search your library for a basic land card, reveal it, put it into your hand, the
 				<side>front</side>
 				<type>Legendary Artifact — Vehicle // Sorcery — Adventure</type>
 				<maintype>Artifact</maintype>
-				<manacost>5 // G</manacost>
-				<cmc>5</cmc>
+				<manacost>6 // G</manacost>
+				<cmc>6</cmc>
 				<coloridentity>G</coloridentity>
-				<pt>7/6</pt>
+				<pt>5/5</pt>
 			</prop>
 			<tablerow>3</tablerow>
+			<related count="1">Vehicle TOAST</related>
+			<related count="1"> Soldier TOAST</related>
 		</card>
 		<card>
 			<name>The Amulet of Samarkand</name>
@@ -5925,11 +5927,11 @@ Jump-Start (You may cast this card from your graveyard by discarding a card in a
 			<tablerow>3</tablerow>
 		</card>
 		<card>
-			<name>Tails, Miles Prower</name>
+			<name>Miles Prower, Tails</name>
 			<text>Flying
-When Tails, Miles Prower enters, search your library for an Equipment or Vehicle card, reveal it, put it into your hand, then shuffle.
+When Miles Prower, Tails enters, search your library for an Equipment or Vehicle card, reveal it, put it into your hand, then shuffle.
 Whenever you cast a historic spell, scry 1. (Artifacts, legendaries, and Sagas are historic.)</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/332.png" num="38">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/332.png" num="24">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6992,7 +6994,7 @@ Whenever you attack with three or more creatures, create a Weapon token attached
 		<card>
 			<name>Forest</name>
 			<text></text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/393.png" num="361">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/393.png" num="365">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -7043,15 +7045,15 @@ Whenever you cast a noncreature spell, Moby-Dick dives. (A diving creature can&a
 			<name>Pikachu</name>
 			<text>Companion — Your starting deck contains exactly five creature cards. (If this card is your chosen companion, you may put it into your hand from outside the game for {3} as a sorcery.)
 Prowess
-When Pikachu enters, exile the top card of your library. You may play that card until the end of your next turn.</text>
+When Pikachu enters, return target instant or sorcery card from your graveyard to your hand.</text>
 			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/396.png" num="161">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Legendary Creature — Elemental Mouse</type>
 				<maintype>Creature</maintype>
-				<manacost>1R</manacost>
-				<cmc>2</cmc>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
 				<colors>R</colors>
 				<coloridentity>R</coloridentity>
 				<pt>2/1</pt>
@@ -7127,7 +7129,7 @@ Selene Gallio&apos;s power is equal to your devotion to black.</text>
 			<name>Force Captain Catra</name>
 			<text>Flash
 When Force Captain Catra enters, you draw a card and you lose 2 life.
-As long as your life total is 13 or less, Force Captain Catra gets +2/+2 and has menace.</text>
+As long as your life total is 10 or less, Force Captain Catra gets +2/+2 and has menace.</text>
 			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/401.png" num="109">TOAST</set>
 			<prop>
 				<layout>normal</layout>
@@ -7194,6 +7196,66 @@ III — Return target creature card from your graveyard to your hand.</text>
 				<coloridentity>BG</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Swamp</name>
+			<text></text>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/405.png" num="363">TOAST</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Swamp</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Plains</name>
+			<text></text>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/406.png" num="361">TOAST</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Plains</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Mountain</name>
+			<text></text>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/407.png" num="364">TOAST</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Mountain</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Island</name>
+			<text></text>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/408.png" num="362">TOAST</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Island</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
 		</card>
 	</cards>
 </cockatrice_carddatabase>

@@ -195,7 +195,7 @@
 			"rarity": "special",
 			"mana_cost": "{2}{W}",
 			"type": "Legendary Creature — Human Noble Rebel",
-			"collector_number": "29",
+			"collector_number": "30",
 			"image_uris": {
 				"en": "https://toastiferous.github.io/sets/TOAST-files/img/19.png"
 			}
@@ -595,7 +595,7 @@
 			"rarity": "special",
 			"mana_cost": "{3}{W}",
 			"type": "Legendary Creature — Noble",
-			"collector_number": "31",
+			"collector_number": "32",
 			"image_uris": {
 				"en": "https://toastiferous.github.io/sets/TOAST-files/img/59.png"
 			}
@@ -785,7 +785,7 @@
 			"rarity": "special",
 			"mana_cost": "{W}",
 			"type": "Legendary Artifact Creature — Rebel",
-			"collector_number": "26",
+			"collector_number": "27",
 			"image_uris": {
 				"en": "https://toastiferous.github.io/sets/TOAST-files/img/78.png"
 			}
@@ -835,7 +835,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{W}",
 			"type": "Legendary Creature — Spirit",
-			"collector_number": "37",
+			"collector_number": "38",
 			"image_uris": {
 				"en": "https://toastiferous.github.io/sets/TOAST-files/img/83.png"
 			}
@@ -1315,7 +1315,7 @@
 			"rarity": "special",
 			"mana_cost": "{4}{W}",
 			"type": "Legendary Creature — Faerie Wizard",
-			"collector_number": "32",
+			"collector_number": "33",
 			"image_uris": {
 				"en": "https://toastiferous.github.io/sets/TOAST-files/img/131.png"
 			}
@@ -1345,7 +1345,7 @@
 			"rarity": "special",
 			"mana_cost": "{W}",
 			"type": "Legendary Creature — Mutant Hero",
-			"collector_number": "33",
+			"collector_number": "34",
 			"image_uris": {
 				"en": "https://toastiferous.github.io/sets/TOAST-files/img/134.png"
 			}
@@ -1515,7 +1515,7 @@
 			"rarity": "special",
 			"mana_cost": "{W}",
 			"type": "Legendary Creature — Human Soldier",
-			"collector_number": "30",
+			"collector_number": "31",
 			"image_uris": {
 				"en": "https://toastiferous.github.io/sets/TOAST-files/img/151.png"
 			}
@@ -1855,7 +1855,7 @@
 			"rarity": "special",
 			"mana_cost": "{W}",
 			"type": "Instant",
-			"collector_number": "34",
+			"collector_number": "35",
 			"image_uris": {
 				"en": "https://toastiferous.github.io/sets/TOAST-files/img/185.png"
 			}
@@ -2085,7 +2085,7 @@
 			"rarity": "special",
 			"mana_cost": "{W}",
 			"type": "Enchantment — Aura",
-			"collector_number": "24",
+			"collector_number": "25",
 			"image_uris": {
 				"en": "https://toastiferous.github.io/sets/TOAST-files/img/208.png"
 			}
@@ -2141,7 +2141,7 @@
 			}
 		},
 		{
-			"name": "Somewhere Over The Rainbow",
+			"name": "Somewhere Over the Rainbow",
 			"rarity": "special",
 			"mana_cost": "{G}",
 			"type": "Sorcery",
@@ -2415,7 +2415,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{W}",
 			"type": "Legendary Creature — Bear Warrior",
-			"collector_number": "28",
+			"collector_number": "29",
 			"image_uris": {
 				"en": "https://toastiferous.github.io/sets/TOAST-files/img/241.png"
 			}
@@ -2655,7 +2655,7 @@
 			"rarity": "special",
 			"mana_cost": "{W}",
 			"type": "Sorcery",
-			"collector_number": "25",
+			"collector_number": "26",
 			"image_uris": {
 				"en": "https://toastiferous.github.io/sets/TOAST-files/img/265.png"
 			}
@@ -2665,7 +2665,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{W}",
 			"type": "Artifact",
-			"collector_number": "27",
+			"collector_number": "28",
 			"image_uris": {
 				"en": "https://toastiferous.github.io/sets/TOAST-files/img/266.png"
 			}
@@ -2965,7 +2965,7 @@
 			"rarity": "special",
 			"mana_cost": "{W}",
 			"type": "Instant",
-			"collector_number": "36",
+			"collector_number": "37",
 			"image_uris": {
 				"en": "https://toastiferous.github.io/sets/TOAST-files/img/296.png"
 			}
@@ -2985,7 +2985,7 @@
 			"rarity": "special",
 			"mana_cost": "{2}{W}",
 			"type": "Enchantment",
-			"collector_number": "35",
+			"collector_number": "36",
 			"image_uris": {
 				"en": "https://toastiferous.github.io/sets/TOAST-files/img/298.png"
 			}
@@ -3013,7 +3013,7 @@
 		{
 			"name": "Air Destroyer Goliath",
 			"rarity": "special",
-			"mana_cost": "{5}",
+			"mana_cost": "{6}",
 			"type": "Legendary Artifact — Vehicle",
 			"collector_number": "273",
 			"image_uris": {
@@ -3321,11 +3321,11 @@
 			}
 		},
 		{
-			"name": "Tails, Miles Prower",
+			"name": "Miles Prower, Tails",
 			"rarity": "special",
 			"mana_cost": "{1}{W}",
 			"type": "Legendary Creature — Fox Artificer",
-			"collector_number": "38",
+			"collector_number": "24",
 			"image_uris": {
 				"en": "https://toastiferous.github.io/sets/TOAST-files/img/332.png"
 			}
@@ -3935,7 +3935,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Basic Land — Forest",
-			"collector_number": "361",
+			"collector_number": "365",
 			"image_uris": {
 				"en": "https://toastiferous.github.io/sets/TOAST-files/img/393.png"
 			}
@@ -3963,7 +3963,7 @@
 		{
 			"name": "Pikachu",
 			"rarity": "special",
-			"mana_cost": "{1}{R}",
+			"mana_cost": "{3}{R}",
 			"type": "Legendary Creature — Elemental Mouse",
 			"collector_number": "161",
 			"image_uris": {
@@ -4048,6 +4048,46 @@
 			"collector_number": "245",
 			"image_uris": {
 				"en": "https://toastiferous.github.io/sets/TOAST-files/img/404.png"
+			}
+		},
+		{
+			"name": "Swamp",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Basic Land — Swamp",
+			"collector_number": "363",
+			"image_uris": {
+				"en": "https://toastiferous.github.io/sets/TOAST-files/img/405.png"
+			}
+		},
+		{
+			"name": "Plains",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Basic Land — Plains",
+			"collector_number": "361",
+			"image_uris": {
+				"en": "https://toastiferous.github.io/sets/TOAST-files/img/406.png"
+			}
+		},
+		{
+			"name": "Mountain",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Basic Land — Mountain",
+			"collector_number": "364",
+			"image_uris": {
+				"en": "https://toastiferous.github.io/sets/TOAST-files/img/407.png"
+			}
+		},
+		{
+			"name": "Island",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "362",
+			"image_uris": {
+				"en": "https://toastiferous.github.io/sets/TOAST-files/img/408.png"
 			}
 		}
 	]
@@ -4267,7 +4307,7 @@
 	1 Litany Against Fear
 	1 Paul Muad'Dib Atreides
 	1 Path of Pain
-	1 Somewhere Over The Rainbow
+	1 Somewhere Over the Rainbow
 	1 The White Palace
 	1 City of Tears
 	1 Crystal Peak
@@ -4383,7 +4423,7 @@
 	1 The Bat Signal
 	1 Feyd-Rautha Harkonnen
 	1 It's Alive!
-	1 Tails, Miles Prower
+	1 Miles Prower, Tails
 	1 Woke Quintar
 	1 Atom Rom, Kill Screen
 	1 Charmspeak

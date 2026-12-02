@@ -1,4 +1,89 @@
-﻿VERSION 31 CHANGELOG
+﻿VERSION 32 CHANGELOG
+====================
+
+Somewhere Over the Rainbow added.
+Miles Prower, Tails added.
+
+Somewhere Over The Rainbow removed.
+Tails, Miles Prower removed.
+
+Midnight over Sanctaphrax
+rules_text: Escalate {U}
+Choose one or more —
+• Return target spell to its owner's hand.
+• Return target creature to its owner's hand.
+• Draw a card. => Escalate {U} [i](Pay this cost for each mode chosen beyond the first.)[/i]
+Choose one or more —
+• Return target spell to its owner's hand.
+• Return target creature to its owner's hand.
+• Draw a card.
+
+The Regent
+rules_text: Flash
+When The Regent enters, he deals 20 damage to up to one target tapped creature.
+Whenever you cast a noncreature spell, create a 1/1 colorless Minion artifact creature token. => Flash
+When The Regent enters, he deals 12 damage to up to one target tapped creature.
+Whenever you cast a noncreature spell, create a 1/1 colorless Minion artifact creature token.
+
+Streex, Street Shark
+rules_text: Whenever Streex, Street Shark enters or attacks, each player gets three rad counters.
+{1}, Exile three cards from your graveyard: Streex becomes a land with “{T}: Add {C}” until end of turn. Activate only once each turn. => Whenever Streex, Street Shark enters or attacks, each player gets three rad counters.
+{1}, Exile three cards from your graveyard: Streex becomes a land with “{T}: Add {C}” until end of turn. Activate only outside of combat.
+
+Elderstahl, Twilight of the Gods
+rules_text: When Elderstahl, Twilight of the Gods enters, destroy up to one target nonland permanent.
+Equipped creature gets +1/+1 and has deathtouch and lifelink.
+Equip {2} => When Elderstahl, Twilight of the Gods enters, destroy up to one target nonland permanent.
+Equipped creature gets +1/+1 and has deathtouch and lifelink.
+Equip {3}
+
+Banish
+flavor_text: [i]“Forgive me for this violence I am about to commit.”[/i] => [i]“Forgive me for this violence I am about to commit.”
+—82 White Chain Born in Emptiness Returns to Subdue Evil[/i]
+
+Paul Muad'Dib Atreides
+
+To Me, My X-Men!
+artist: Clever Santos => Axell Mejia
+
+Air Destroyer Goliath
+cost: {5} => {6}
+rules_text: Flying, trample
+When Air Destroyer Goliath enters, you gain 7 life.
+Crew 3 => Flying
+When Air Destroyer Goliath enters, create a 3/3 colorless Vehicle artifact token with flying and crew 1 and a 1/1 white Soldier creature token.
+Crew 3
+pt: 7/6 => 5/5
+
+Bayou
+artist:  => Mariana Salimena
+
+Tundra
+flavor_text: [i][/i] => [i]“. . . The bright tingle of the stars, or the music of the aurora, or best of all the silky feeling of moonlight on our skin. It's worth being cold for that.”
+—Serafina Pekkala[/i]
+artist:  => Dominic Harman
+
+Badlands
+flavor_text: [i][/i] => [i]“Don't waste your time waiting!”[/i]
+artist:  => Columbia Records
+
+Pikachu
+cost: {1}{R} => {3}{R}
+rules_text: Companion — Your starting deck contains exactly five creature cards. [i](If this card is your chosen companion, you may put it into your hand from outside the game for {3} as a sorcery.)[/i]
+Prowess
+When Pikachu enters, exile the top card of your library. You may play that card until the end of your next turn. => Companion — Your starting deck contains exactly five creature cards. [i](If this card is your chosen companion, you may put it into your hand from outside the game for {3} as a sorcery.)[/i]
+Prowess
+When Pikachu enters, return target instant or sorcery card from your graveyard to your hand.
+
+Force Captain Catra
+rules_text: Flash
+When Force Captain Catra enters, you draw a card and you lose 2 life.
+As long as your life total is 13 or less, Force Captain Catra gets +2/+2 and has menace. => Flash
+When Force Captain Catra enters, you draw a card and you lose 2 life.
+As long as your life total is 10 or less, Force Captain Catra gets +2/+2 and has menace.
+
+
+VERSION 31 CHANGELOG
 ====================
 
 Princess Leia Organa added.
