@@ -1,4 +1,11 @@
-﻿VERSION 32 CHANGELOG
+﻿VERSION 33 CHANGELOG
+====================
+
+
+Garokk, The Petrified Man removed.
+
+
+VERSION 32 CHANGELOG
 ====================
 
 Somewhere Over the Rainbow added.

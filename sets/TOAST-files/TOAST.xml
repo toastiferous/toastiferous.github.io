@@ -5026,7 +5026,7 @@ Return target permanent you control to its owner&apos;s hand.</text>
 		<card>
 			<name>Map Token TOAST</name>
 			<text>{1}, {T}, Sacrifice this artifact: Target creature you control explores. Activate only as a sorcery. (Reveal the top card of your library. Put that card into your hand if it&apos;s a land. Otherwise, put a +1/+1 counter on that creature, then put the card back or put it into your graveyard.)</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/281.png" num="35">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/281.png" num="34">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6002,7 +6002,7 @@ Exhaust — {5}: Atom Rom deals 7 damage to target creature. (Activate each exha
 		<card>
 			<name>Serpent TOAST</name>
 			<text></text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/336.png" num="38">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/336.png" num="37">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6036,7 +6036,7 @@ Exhaust — {5}: Atom Rom deals 7 damage to target creature. (Activate each exha
 		<card>
 			<name>Beast TOAST</name>
 			<text></text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/338.png" num="21">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/338.png" num="20">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6072,7 +6072,7 @@ Exhaust — {5}: Atom Rom deals 7 damage to target creature. (Activate each exha
 		<card>
 			<name>Minion TOAST</name>
 			<text></text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/340.png" num="36">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/340.png" num="35">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6089,7 +6089,7 @@ Exhaust — {5}: Atom Rom deals 7 damage to target creature. (Activate each exha
 			<name>Terrible Eye Token TOAST</name>
 			<text>As long as this Equipment is attached to a creature, you may cast spells from your hand without paying their mana costs
 Equip {9}</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/341.png" num="39">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/341.png" num="38">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6120,27 +6120,9 @@ When this token enters, exile target creature with mana value 3 or less an oppon
 			<token>1</token>
 		</card>
 		<card>
-			<name>Garokk, The Petrified Man TOAST</name>
-			<text></text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/343.png" num="17">TOAST</set>
-			<prop>
-				<layout>normal</layout>
-				<side>front</side>
-				<type>Token Legendary Creature — God</type>
-				<maintype>Creature</maintype>
-				<manacost></manacost>
-				<cmc>0</cmc>
-				<colors>B</colors>
-				<coloridentity>B</coloridentity>
-				<pt>4/4</pt>
-			</prop>
-			<tablerow>2</tablerow>
-			<token>1</token>
-		</card>
-		<card>
 			<name>Soldier TOAST</name>
 			<text></text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/344.png" num="12">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/343.png" num="12">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6158,7 +6140,7 @@ When this token enters, exile target creature with mana value 3 or less an oppon
 		<card>
 			<name>The Dragon&apos;s Egg TOAST</name>
 			<text>{T}: Add {B}{B}{B}.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/345.png" num="16">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/344.png" num="16">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6175,7 +6157,7 @@ When this token enters, exile target creature with mana value 3 or less an oppon
 		<card>
 			<name>The Arkenstone TOAST</name>
 			<text>{T}: Add {W}{W}{W}.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/346.png" num="4">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/345.png" num="4">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6192,7 +6174,7 @@ When this token enters, exile target creature with mana value 3 or less an oppon
 		<card>
 			<name>The Crimson Gem of Cyttorak TOAST</name>
 			<text>{T}: Add {R}{R}{R}.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/347.png" num="22">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/346.png" num="21">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6209,7 +6191,7 @@ When this token enters, exile target creature with mana value 3 or less an oppon
 		<card>
 			<name>The Thorned Emerald TOAST</name>
 			<text>{T}: Add {G}{G}{G}.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/348.png" num="28">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/347.png" num="27">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6226,7 +6208,7 @@ When this token enters, exile target creature with mana value 3 or less an oppon
 		<card>
 			<name>Knight TOAST</name>
 			<text>Vigilance</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/349.png" num="8">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/348.png" num="8">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6244,7 +6226,7 @@ When this token enters, exile target creature with mana value 3 or less an oppon
 		<card>
 			<name>Forest TOAST</name>
 			<text></text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/350.png" num="44">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/349.png" num="43">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6260,7 +6242,7 @@ When this token enters, exile target creature with mana value 3 or less an oppon
 		<card>
 			<name>Hero TOAST</name>
 			<text></text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/351.png" num="2">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/350.png" num="2">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6277,7 +6259,7 @@ When this token enters, exile target creature with mana value 3 or less an oppon
 			<name>Weapon TOAST</name>
 			<text>Equipped creature gets +1/+1.
 Equip {2}</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/352.png" num="41">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/351.png" num="40">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6292,7 +6274,7 @@ Equip {2}</text>
 		<card>
 			<name>Food Minion TOAST</name>
 			<text>{2}, {T}, Sacrifice this token: You gain 3 life.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/353.png" num="34">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/352.png" num="33">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6308,7 +6290,7 @@ Equip {2}</text>
 		<card>
 			<name>Alethiometer TOAST</name>
 			<text>{T}: Draw a card, then discard a card.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/354.png" num="30">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/353.png" num="29">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6323,7 +6305,7 @@ Equip {2}</text>
 		<card>
 			<name>Construct TOAST</name>
 			<text>This creature gets +1/+1 for each artifact you control.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/355.png" num="33">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/354.png" num="32">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6339,7 +6321,7 @@ Equip {2}</text>
 		<card>
 			<name>Everywhere TOAST</name>
 			<text>This land is a Plains, Island, Swamp, Mountain, and Forest. ({T}: Add {W}, {U}, {B}, {R}, or {G}.)</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/356.png" num="43">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/355.png" num="42">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6354,7 +6336,7 @@ Equip {2}</text>
 		<card>
 			<name>Desert TOAST</name>
 			<text>{T}: Add {C}.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/357.png" num="42">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/356.png" num="41">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6369,7 +6351,7 @@ Equip {2}</text>
 		<card>
 			<name>Wurm TOAST</name>
 			<text></text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/358.png" num="29">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/357.png" num="28">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6387,7 +6369,7 @@ Equip {2}</text>
 		<card>
 			<name>Mutant Hero TOAST</name>
 			<text>Battle cry (Whenever this creature attacks, each other attacking creature gets +1/+0 until end of turn.)</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/359.png" num="9">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/358.png" num="9">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6405,7 +6387,7 @@ Equip {2}</text>
 		<card>
 			<name>Mutant TOAST</name>
 			<text></text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/360.png" num="18">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/359.png" num="17">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6423,7 +6405,7 @@ Equip {2}</text>
 		<card>
 			<name>Skeleton Army TOAST</name>
 			<text></text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/361.png" num="19">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/360.png" num="18">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6441,7 +6423,7 @@ Equip {2}</text>
 		<card>
 			<name>Spirit TOAST</name>
 			<text>Flying</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/362.png" num="13">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/361.png" num="13">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6459,7 +6441,7 @@ Equip {2}</text>
 		<card>
 			<name>Possum TOAST</name>
 			<text></text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/363.png" num="27">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/362.png" num="26">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6477,7 +6459,7 @@ Equip {2}</text>
 		<card>
 			<name>Powerstone TOAST</name>
 			<text>{T}: Add {C}. This mana can&apos;t be spent to cast a nonartifact spell.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/364.png" num="37">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/363.png" num="36">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6492,7 +6474,7 @@ Equip {2}</text>
 		<card>
 			<name>Clue TOAST</name>
 			<text>{2}, Sacrifice this token: Draw a card.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/365.png" num="32">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/364.png" num="31">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6507,7 +6489,7 @@ Equip {2}</text>
 		<card>
 			<name>Rebel TOAST</name>
 			<text>Vigilance</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/366.png" num="10">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/365.png" num="10">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6525,7 +6507,7 @@ Equip {2}</text>
 		<card>
 			<name>Human Warlock TOAST</name>
 			<text></text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/367.png" num="7">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/366.png" num="7">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6543,7 +6525,7 @@ Equip {2}</text>
 		<card>
 			<name>Angel TOAST</name>
 			<text>Flying, vigilance</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/368.png" num="3">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/367.png" num="3">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6562,7 +6544,7 @@ Equip {2}</text>
 			<name>Vehicle TOAST</name>
 			<text>Flying
 Crew 1</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/369.png" num="40">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/368.png" num="39">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6578,7 +6560,7 @@ Crew 1</text>
 		<card>
 			<name>Testing Module TOAST</name>
 			<text>{T}: Target player loses 3 life unless they sacrifice a nonland permanent of their choice or discard a card.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/370.png" num="20">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/369.png" num="19">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6595,7 +6577,7 @@ Crew 1</text>
 		<card>
 			<name>Elemental TOAST</name>
 			<text></text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/371.png" num="25">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/370.png" num="24">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6613,7 +6595,7 @@ Crew 1</text>
 		<card>
 			<name>Dwarf Soldier TOAST</name>
 			<text></text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/372.png" num="6">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/371.png" num="6">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6633,7 +6615,7 @@ Crew 1</text>
 			<text>Kicker—Tap two untapped creatures you control. (You may tap two untapped creatures you control in addition to any other costs as you cast this spell.)
 This spell can&apos;t be countered.
 Counter any number of target spells and/or abilities. If this spell was kicked, draw a card.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/373.png" num="76">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/372.png" num="76">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6650,7 +6632,7 @@ Counter any number of target spells and/or abilities. If this spell was kicked, 
 			<name>Unlock the Veil</name>
 			<text>As an additional cost to cast this spell, discard a card or pay {2}.
 Target creature&apos;s controller puts it on the top or bottom of their library.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/374.png" num="84">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/373.png" num="84">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6671,7 +6653,7 @@ When Iscend Comprine enters, choose two —
 • Two target players each draw a card.
 • Target player creates a 1/1 white Soldier creature token.
 • Put a +1/+1 counter on target creature.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/375.png" num="20">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/374.png" num="20">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6691,7 +6673,7 @@ When Iscend Comprine enters, choose two —
 			<text>Choose one —
 • Return target permanent card from your graveyard to your hand.
 • Create an Island token.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/376.png" num="187">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/375.png" num="187">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6708,7 +6690,7 @@ When Iscend Comprine enters, choose two —
 			<name>A Spread of Rampant Green</name>
 			<text>You may play lands from your graveyard.
 {1}, Sacrifice a land: Tap target permanent.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/377.png" num="263">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/376.png" num="263">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6726,7 +6708,7 @@ When Iscend Comprine enters, choose two —
 			<name>The Traitor Baru Cormorant</name>
 			<text>At the beginning of your end step, Baru connives. (Draw a card, then discard a card. If you discarded a nonland card, put a +1/+1 counter on that creature.)
 Exhaust — {3}, Sacrifice an artifact, another creature, and a land: You become the monarch.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/378.png" num="82">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/377.png" num="82">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6744,7 +6726,7 @@ Exhaust — {3}, Sacrifice an artifact, another creature, and a land: You become
 			<name>Amara Juliana Olivians Aquilla</name>
 			<text>Prowess
 Whenever Amara Juliana Olivians Aquilla attacks, create a Mountain token. Sacrifice that token at end of combat.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/379.png" num="134">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/378.png" num="134">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6763,7 +6745,7 @@ Whenever Amara Juliana Olivians Aquilla attacks, create a Mountain token. Sacrif
 			<name>Sebastion Gilberti, Bastion</name>
 			<text>Whenever Sebastion Gilberti enters or you draw your second card each turn, create a 1/1 colorless Robot artifact creature token with flying.
 Exhaust — {10}: Draw four cards. This ability costs {1} less to activate for each artifact you control. (Activate each exhaust ability only once.)</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/380.png" num="293">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/379.png" num="293">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6779,7 +6761,7 @@ Exhaust — {10}: Draw four cards. This ability costs {1} less to activate for e
 			<name>Catch &apos;Em All</name>
 			<text>The first creature spell you cast each turn costs {1} less to cast.
 {3}{G}{G}, Sacrifice Catch ‘Em All: Put a +1/+1 counter on each creature you control. Activate only as a sorcery.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/381.png" num="185">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/380.png" num="185">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6797,7 +6779,7 @@ Exhaust — {10}: Draw four cards. This ability costs {1} less to activate for e
 			<text>Vigilance, menace
 The Terminator has protection from opponents with one or fewer cards in hand.
 When The Terminator dies, put it into its owner&apos;s library third from the top.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/382.png" num="296">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/381.png" num="296">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6813,7 +6795,7 @@ When The Terminator dies, put it into its owner&apos;s library third from the to
 			<name>The Dragon Scroll</name>
 			<text>The Dragon Scroll enters tapped.
 {T}, Sacrifice The Dragon Scroll: Draw a card.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/383.png" num="284">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/382.png" num="284">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6828,7 +6810,7 @@ When The Terminator dies, put it into its owner&apos;s library third from the to
 			<name>Aminata IsiSegu</name>
 			<text>When Aminata IsiSegu enters, create a Weapon token. (It&apos;s a colorless Equipment artifact token with &quot;Equipped creature gets +1/+1&quot; and equip {2}.)
 Sacrifice Aminata IsiSegu: Target creature gains hexproof and indestructible until end of turn.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/384.png" num="3">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/383.png" num="3">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6848,7 +6830,7 @@ Sacrifice Aminata IsiSegu: Target creature gains hexproof and indestructible unt
 			<text>{1}, {T}: Create a Blood token if you don&apos;t control one.
 {2}, {T}, Sacrifice a creature: Return target creature card with mana value 3 or less from your graveyard to the battlefield. Activate only as a sorcery.
 {3}: Untap Allied Mastercomputer.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/385.png" num="90">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/384.png" num="90">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6866,7 +6848,7 @@ Sacrifice Aminata IsiSegu: Target creature gains hexproof and indestructible unt
 			<name>Extrapolate</name>
 			<text>Draw a card. Scry 2.
 Mayhem {U} (You may cast this card from your graveyard for {U} if you discarded it this turn. Timing rules still apply.)</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/386.png" num="56">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/385.png" num="56">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6882,7 +6864,7 @@ Mayhem {U} (You may cast this card from your graveyard for {U} if you discarded 
 		<card>
 			<name>Hemokinesis</name>
 			<text>Hemokinesis deals 4 damage to target creature. Excess damage is dealt to you instead.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/387.png" num="154">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/386.png" num="154">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6901,7 +6883,7 @@ Mayhem {U} (You may cast this card from your graveyard for {U} if you discarded 
 [+1]: Create a 1/1 white Soldier creature token. Creatures you control get +1/+0 and gain haste until end of turn.
 [-2]: Destroy target artifact. Surge deals 3 damage to that artifact&apos;s controller.
 [-6]: You get an emblem with &quot;{R}, Sacrifice a land: This emblem deals 3 damage to any target.&quot;</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/388.png" num="155">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/387.png" num="155">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6921,7 +6903,7 @@ Mayhem {U} (You may cast this card from your graveyard for {U} if you discarded 
 			<name>Imperial March</name>
 			<text>At the beginning of your precombat main phase, you lose 1 life and create a 1/1 white Soldier token. 
 Whenever you attack with three or more creatures, create a Weapon token attached to target attacking creature. (It&apos;s a colorless Equipment artifact token with &quot;Equipped creature gets +1/+1&quot; and equip {2}.)</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/389.png" num="241">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/388.png" num="241">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6941,7 +6923,7 @@ Whenever you attack with three or more creatures, create a Weapon token attached
 			<text>[+1]: Exile the top card of your library. You may play it until the end of your next turn.
 [-3]: Pendeghast Token deals 5 damage to any target.
 [-7]: Create three tokens that are copies of target creature. They gain haste. Exile them at the beginning of the next end step.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/390.png" num="24">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/389.png" num="23">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6958,7 +6940,7 @@ Whenever you attack with three or more creatures, create a Weapon token attached
 		<card>
 			<name>Demon Spirit TOAST</name>
 			<text>Haste</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/391.png" num="23">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/390.png" num="22">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6976,7 +6958,7 @@ Whenever you attack with three or more creatures, create a Weapon token attached
 		<card>
 			<name>Faerie TOAST</name>
 			<text></text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/392.png" num="26">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/391.png" num="25">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -6994,7 +6976,7 @@ Whenever you attack with three or more creatures, create a Weapon token attached
 		<card>
 			<name>Forest</name>
 			<text></text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/393.png" num="365">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/392.png" num="365">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -7009,7 +6991,7 @@ Whenever you attack with three or more creatures, create a Weapon token attached
 		<card>
 			<name>Gift of Power</name>
 			<text>Look at the top four cards of your library. Put one of them into your hand and the rest into your graveyard.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/394.png" num="59">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/393.png" num="59">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -7027,7 +7009,7 @@ Whenever you attack with three or more creatures, create a Weapon token attached
 			<text>This spell costs {1} less to cast for each noncreature, nonland card in your graveyard.
 Haste
 Whenever you cast a noncreature spell, Moby-Dick dives. (A diving creature can&apos;t be blocked until the next time it deals combat damage.)</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/395.png" num="252">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/394.png" num="252">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -7046,7 +7028,7 @@ Whenever you cast a noncreature spell, Moby-Dick dives. (A diving creature can&a
 			<text>Companion — Your starting deck contains exactly five creature cards. (If this card is your chosen companion, you may put it into your hand from outside the game for {3} as a sorcery.)
 Prowess
 When Pikachu enters, return target instant or sorcery card from your graveyard to your hand.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/396.png" num="161">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/395.png" num="161">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -7064,7 +7046,7 @@ When Pikachu enters, return target instant or sorcery card from your graveyard t
 			<name>Conflict TOAST</name>
 			<text>(This token enters under an opponent&apos;s control. You and others can attack it.)
 When this battle is defeated, put the contested card into its owner&apos;s hand.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/397.png" num="1">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/396.png" num="1">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -7079,7 +7061,7 @@ When this battle is defeated, put the contested card into its owner&apos;s hand.
 		<card>
 			<name>Blood TOAST</name>
 			<text>{1}, {T}, Discard a card, Sacrifice this token: Draw a card.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/398.png" num="31">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/397.png" num="30">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -7094,7 +7076,7 @@ When this battle is defeated, put the contested card into its owner&apos;s hand.
 		<card>
 			<name>Boldly Go</name>
 			<text>Mill three cards. You may return a permanent card from among them to your hand.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/399.png" num="183">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/398.png" num="183">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -7111,7 +7093,7 @@ When this battle is defeated, put the contested card into its owner&apos;s hand.
 			<name>Selene Gallio</name>
 			<text>Menace, deathtouch
 Selene Gallio&apos;s power is equal to your devotion to black.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/400.png" num="125">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/399.png" num="125">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -7130,7 +7112,7 @@ Selene Gallio&apos;s power is equal to your devotion to black.</text>
 			<text>Flash
 When Force Captain Catra enters, you draw a card and you lose 2 life.
 As long as your life total is 10 or less, Force Captain Catra gets +2/+2 and has menace.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/401.png" num="109">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/400.png" num="109">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -7148,7 +7130,7 @@ As long as your life total is 10 or less, Force Captain Catra gets +2/+2 and has
 			<name>Mortal Kombat</name>
 			<text>When this enchantment enters, target creature you control fights up to one target creature you don&apos;t control.
 If one or more +1/+1 counters would be put on a creature you control, that many plus one +1/+1 counters are put on it instead.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/402.png" num="203">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/401.png" num="203">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -7165,7 +7147,7 @@ If one or more +1/+1 counters would be put on a creature you control, that many 
 			<name>Sink Into the River</name>
 			<text>As an additional cost to cast this spell, exile X cards from your graveyard.
 Look at the top X cards of your library. Put up to two of them into your hand and the rest into your graveyard. You lose 2 life.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/403.png" num="127">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/402.png" num="127">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -7184,7 +7166,7 @@ Look at the top X cards of your library. Put up to two of them into your hand an
 I — Mill four cards.
 II — Return target land card from your graveyard to the battlefield.
 III — Return target creature card from your graveyard to your hand.</text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/404.png" num="245">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/403.png" num="245">TOAST</set>
 			<prop>
 				<layout>saga</layout>
 				<side>front</side>
@@ -7200,7 +7182,7 @@ III — Return target creature card from your graveyard to your hand.</text>
 		<card>
 			<name>Swamp</name>
 			<text></text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/405.png" num="363">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/404.png" num="363">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -7215,7 +7197,7 @@ III — Return target creature card from your graveyard to your hand.</text>
 		<card>
 			<name>Plains</name>
 			<text></text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/406.png" num="361">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/405.png" num="361">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -7230,7 +7212,7 @@ III — Return target creature card from your graveyard to your hand.</text>
 		<card>
 			<name>Mountain</name>
 			<text></text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/407.png" num="364">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/406.png" num="364">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -7245,7 +7227,7 @@ III — Return target creature card from your graveyard to your hand.</text>
 		<card>
 			<name>Island</name>
 			<text></text>
-			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/408.png" num="362">TOAST</set>
+			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/407.png" num="362">TOAST</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
