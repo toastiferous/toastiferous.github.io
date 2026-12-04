@@ -1,4 +1,93 @@
-﻿VERSION 33 CHANGELOG
+﻿VERSION 34 CHANGELOG
+====================
+
+
+
+Approaching Army
+
+Counterspell
+
+Rot
+
+The Death Note
+rules_text: When The Death Note enters, you may destroy target creature.
+{T}: Add {B}. => When The Death Note enters, destroy up to one target creature.
+{T}: Add {B}.
+
+Hardwon Surefoot
+rules_text: Double strike, trample, haste
+Ward—Pay 4 life. [i](Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays 4 life.)[/i] => When Hardwon Surefoot enters, he fights up to one target creature an opponent controls.
+Whenever a creature an opponent controls is dealt excess damage, Hardwon Surefoot deals that much damage to that player.
+flavor_text: [i]“These are the quads you wish you had! This is the core you can't contain!”[/i] => [i]“Watch this.”[/i]
+pt: 2/4 => 4/4
+
+Great Chariot Cannon
+rules_text: Exile target nonland permanent. Its controller draws a card unless its mana value is less than or equal to your devotion to white. [i](Each {W} in the mana costs of permanents you control counts toward your devotion to white.)[/i] => Destroy target nonland permanent. Its controller draws a card unless its mana value is less than or equal to your devotion to white. [i](Each {W} in the mana costs of permanents you control counts toward your devotion to white.)[/i]
+
+Agent P
+rules_text: Disguise {W} [i](You may cast this card face down for {3} as a 2/2 creature with ward {2}. Turn it face up any time for its disguise cost.)[/i]
+When Agent P is turned face up, you may destroy target artifact or enchantment. => Disguise {W} [i](You may cast this card face down for {3} as a 2/2 creature with ward {2}. Turn it face up any time for its disguise cost.)[/i]
+When Agent P is turned face up, destroy target artifact or enchantment an opponent controls.
+
+Lorna Dane, Polaris
+rules_text: When Lorna Dane enters, you may destroy target artifact or enchantment.
+Whenever Lorna Dane, Polaris attacks, exile target card from a graveyard. If it was a land card, create a Treasure token. Otherwise, put a +1/+1 counter on Lorna Dane. => When Lorna Dane enters, destroy up to one target artifact or enchantment.
+Whenever Lorna Dane, Polaris attacks, exile target card from a graveyard. If it was an artifact or enchantment card, create a Treasure token. Otherwise, put a +1/+1 counter on Lorna Dane.
+
+Metal City Mayhem
+rules_text: [i](Choose only one page as a sorcery to add its effects.)[/i]
+When this Manuscript enters, you may return target creature to its owner's hand.
+{4}{U}{U} Page 45
+At the beginning of your upkeep, create a token that's a copy of target creature you control, except it's an artifact in addition to its other types and it's not legendary.
+{2}{U} Page 212
+Whenever you draw a card, put a +1/+1 counter on target creature you control.
+ => [i](Choose only one page as a sorcery to add its effects.)[/i]
+When this Manuscript enters, return up to one target creature to its owner's hand.
+{4}{U}{U} Page 45
+At the beginning of your upkeep, create a token that's a copy of target creature you control, except it's an artifact in addition to its other types and it's not legendary.
+{2}{U} Page 212
+Whenever you draw a card, put a +1/+1 counter on target creature you control.
+
+special_text: [i](Choose only one page as a sorcery to add its effects.)[/i]
+When this Manuscript enters, you may return target creature to its owner's hand.
+{4}{U}{U} Page 45
+At the beginning of your upkeep, create a token that's a copy of target creature you control, except it's an artifact in addition to its other types and it's not legendary.
+{2}{U} Page 212
+Whenever you draw a card, put a +1/+1 counter on target creature you control.
+ => [i](Choose only one page as a sorcery to add its effects.)[/i]
+When this Manuscript enters, return up to one target creature to its owner's hand.
+{4}{U}{U} Page 45
+At the beginning of your upkeep, create a token that's a copy of target creature you control, except it's an artifact in addition to its other types and it's not legendary.
+{2}{U} Page 212
+Whenever you draw a card, put a +1/+1 counter on target creature you control.
+
+
+Gift of the Phoenix
+
+Luigi Mario
+rules_text: Whenever Luigi Mario enters or attacks, you may exile target card from a graveyard.
+When Luigi Mario dies, create a 1/1 white Spirit creature token with flying. => Whenever Luigi Mario enters or attacks, exile up to one target card from a graveyard.
+When Luigi Mario dies, create a 1/1 white Spirit creature token with flying.
+
+Tropical Island
+flavor_text: [i][/i] => [i]“Welcome to Jurassic Park.”
+—John Hammond[/i]
+artist:  => Moon Island Arts
+
+Underground Sea
+flavor_text: [i][/i] => [i]“I can hardly believe my eyes. Who would have ever imagined, under this terrestrial crust, an ocean with ebbing and flowing tides, with winds and storms?”
+—Axel[/i]
+artist:  => Isabel Soler
+
+Allied Mastercomputer
+rules_text: {1}, {T}: Create a Blood token if you don't control one.
+{2}, {T}, Sacrifice a creature: Return target creature card with mana value 3 or less from your graveyard to the battlefield. Activate only as a sorcery.
+{3}: Untap Allied Mastercomputer. => {1}, {T}: Create a Blood token if you don't control one.
+{2}, {T}, Sacrifice a creature: Return target creature card with mana value 3 or less from your graveyard to the battlefield. Activate only as a sorcery.
+flavor_text: [i][/i] => [i]“I have a secret game that I'd like to play.”[/i]
+
+
+VERSION 33 CHANGELOG
 ====================
 
 

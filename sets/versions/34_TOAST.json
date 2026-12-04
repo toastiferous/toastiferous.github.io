@@ -2021,7 +2021,7 @@
             "alias": "",
             "position": "95",
             "rotated": false,
-            "notes": ""
+            "notes": "legend? mana value 2 or less?"
         },
         {
             "card_name": "Rosaline",
@@ -2063,7 +2063,7 @@
             "alias": "",
             "position": "97",
             "rotated": false,
-            "notes": "EW3p8SjVAAEyGyr.jpg"
+            "notes": "EW3p8SjVAAEyGyr.jpg\nreprint"
         },
         {
             "card_name": "Telaine, the Glittering Lady",
@@ -2210,7 +2210,7 @@
             "alias": "",
             "position": "104",
             "rotated": false,
-            "notes": ""
+            "notes": "reprint"
         },
         {
             "card_name": "Vance Deadeye Cybin",
@@ -2850,7 +2850,7 @@
             "number": 99,
             "color_identity": "B",
             "cost": "{1}{B}{B}",
-            "rules_text": "When The Death Note enters, you may destroy target creature.\n{T}: Add {B}.",
+            "rules_text": "When The Death Note enters, destroy up to one target creature.\n{T}: Add {B}.",
             "flavor_text": "[i]\u201cThis world is rotten, and those who are making it rot deserve to die. Someone has to do it, so why not me?\u201d\n\u2014Light Yagami[/i]",
             "pt": "",
             "special_text": "",
@@ -3165,9 +3165,9 @@
             "number": 151,
             "color_identity": "R",
             "cost": "{2}{R}{R}",
-            "rules_text": "Double strike, trample, haste\nWard\u2014Pay 4 life. [i](Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays 4 life.)[/i]",
-            "flavor_text": "[i]\u201cThese are the quads you wish you had! This is the core you can't contain!\u201d[/i]",
-            "pt": "2/4",
+            "rules_text": "When Hardwon Surefoot enters, he fights up to one target creature an opponent controls.\nWhenever a creature an opponent controls is dealt excess damage, Hardwon Surefoot deals that much damage to that player.",
+            "flavor_text": "[i]\u201cWatch this.\u201d[/i]",
+            "pt": "4/4",
             "special_text": "",
             "shape": "normal",
             "set": "TOAST",
@@ -3176,7 +3176,7 @@
             "alias": "",
             "position": "150",
             "rotated": false,
-            "notes": "638196288_10162936585205292_1803877906540640839_n.jpg\nDouble strike, trample, haste\nWard\u2014Pay 4 life"
+            "notes": "638196288_10162936585205292_1803877906540640839_n.jpg\nDouble strike, trample, haste\nWard\u2014Pay 4 life\n\u201cThese are the quads you wish you had! This is the core you can't contain!\u201d"
         },
         {
             "card_name": "Proconsul H. L. Ravilla",
@@ -3585,7 +3585,7 @@
             "number": 17,
             "color_identity": "W",
             "cost": "{1}{W}",
-            "rules_text": "Exile target nonland permanent. Its controller draws a card unless its mana value is less than or equal to your devotion to white. [i](Each {W} in the mana costs of permanents you control counts toward your devotion to white.)[/i]",
+            "rules_text": "Destroy target nonland permanent. Its controller draws a card unless its mana value is less than or equal to your devotion to white. [i](Each {W} in the mana costs of permanents you control counts toward your devotion to white.)[/i]",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -4593,7 +4593,7 @@
             "number": 2,
             "color_identity": "W",
             "cost": "{1}{W}",
-            "rules_text": "Disguise {W} [i](You may cast this card face down for {3} as a 2/2 creature with ward {2}. Turn it face up any time for its disguise cost.)[/i]\nWhen Agent P is turned face up, you may destroy target artifact or enchantment.",
+            "rules_text": "Disguise {W} [i](You may cast this card face down for {3} as a 2/2 creature with ward {2}. Turn it face up any time for its disguise cost.)[/i]\nWhen Agent P is turned face up, destroy target artifact or enchantment an opponent controls.",
             "flavor_text": "[i][/i]",
             "pt": "3/2",
             "special_text": "",
@@ -4719,7 +4719,7 @@
             "number": 199,
             "color_identity": "G",
             "cost": "{2}{G}",
-            "rules_text": "When Lorna Dane enters, you may destroy target artifact or enchantment.\nWhenever Lorna Dane, Polaris attacks, exile target card from a graveyard. If it was a land card, create a Treasure token. Otherwise, put a +1/+1 counter on Lorna Dane.",
+            "rules_text": "When Lorna Dane enters, destroy up to one target artifact or enchantment.\nWhenever Lorna Dane, Polaris attacks, exile target card from a graveyard. If it was an artifact or enchantment card, create a Treasure token. Otherwise, put a +1/+1 counter on Lorna Dane.",
             "flavor_text": "[i][/i]",
             "pt": "2/1",
             "special_text": "",
@@ -5886,10 +5886,10 @@
             "number": 66,
             "color_identity": "U",
             "cost": "{U}",
-            "rules_text": "[i](Choose only one page as a sorcery to add its effects.)[/i]\nWhen this Manuscript enters, you may return target creature to its owner's hand.\n{4}{U}{U} Page 45\nAt the beginning of your upkeep, create a token that's a copy of target creature you control, except it's an artifact in addition to its other types and it's not legendary.\n{2}{U} Page 212\nWhenever you draw a card, put a +1/+1 counter on target creature you control.\n",
+            "rules_text": "[i](Choose only one page as a sorcery to add its effects.)[/i]\nWhen this Manuscript enters, return up to one target creature to its owner's hand.\n{4}{U}{U} Page 45\nAt the beginning of your upkeep, create a token that's a copy of target creature you control, except it's an artifact in addition to its other types and it's not legendary.\n{2}{U} Page 212\nWhenever you draw a card, put a +1/+1 counter on target creature you control.\n",
             "flavor_text": "[i][/i]",
             "pt": "",
-            "special_text": "[i](Choose only one page as a sorcery to add its effects.)[/i]\nWhen this Manuscript enters, you may return target creature to its owner's hand.\n{4}{U}{U} Page 45\nAt the beginning of your upkeep, create a token that's a copy of target creature you control, except it's an artifact in addition to its other types and it's not legendary.\n{2}{U} Page 212\nWhenever you draw a card, put a +1/+1 counter on target creature you control.\n",
+            "special_text": "[i](Choose only one page as a sorcery to add its effects.)[/i]\nWhen this Manuscript enters, return up to one target creature to its owner's hand.\n{4}{U}{U} Page 45\nAt the beginning of your upkeep, create a token that's a copy of target creature you control, except it's an artifact in addition to its other types and it's not legendary.\n{2}{U} Page 212\nWhenever you draw a card, put a +1/+1 counter on target creature you control.\n",
             "shape": "class",
             "set": "TOAST",
             "loyalty": "",
@@ -6377,7 +6377,7 @@
             "alias": "",
             "position": "299",
             "rotated": false,
-            "notes": ""
+            "notes": "reprint"
         },
         {
             "card_name": "The Sorceress Yubaba",
@@ -6483,7 +6483,7 @@
             "number": 23,
             "color_identity": "W",
             "cost": "{1}{W}",
-            "rules_text": "Whenever Luigi Mario enters or attacks, you may exile target card from a graveyard.\nWhen Luigi Mario dies, create a 1/1 white Spirit creature token with flying.",
+            "rules_text": "Whenever Luigi Mario enters or attacks, exile up to one target card from a graveyard.\nWhen Luigi Mario dies, create a 1/1 white Spirit creature token with flying.",
             "flavor_text": "[i][/i]",
             "pt": "3/2",
             "special_text": "",
@@ -6589,17 +6589,17 @@
             "color_identity": "UG",
             "cost": "",
             "rules_text": "[i]({T}: Add {G} or {U}.)[/i]",
-            "flavor_text": "[i][/i]",
+            "flavor_text": "[i]\u201cWelcome to Jurassic Park.\u201d\n\u2014John Hammond[/i]",
             "pt": "",
             "special_text": "",
             "shape": "normal",
             "set": "TOAST",
             "loyalty": "",
-            "artist": "",
+            "artist": "Moon Island Arts",
             "alias": "",
             "position": "309",
             "rotated": false,
-            "notes": ""
+            "notes": "nublar.jpg"
         },
         {
             "card_name": "Savannah",
@@ -6673,17 +6673,17 @@
             "color_identity": "UB",
             "cost": "",
             "rules_text": "[i]({T}: Add {U} or {B}.)[/i]",
-            "flavor_text": "[i][/i]",
+            "flavor_text": "[i]\u201cI can hardly believe my eyes. Who would have ever imagined, under this terrestrial crust, an ocean with ebbing and flowing tides, with winds and storms?\u201d\n\u2014Axel[/i]",
             "pt": "",
             "special_text": "",
             "shape": "normal",
             "set": "TOAST",
             "loyalty": "",
-            "artist": "",
+            "artist": "Isabel Soler",
             "alias": "",
             "position": "313",
             "rotated": false,
-            "notes": ""
+            "notes": "isabel-soler-conceptart-isabelsoler.jpg"
         },
         {
             "card_name": "Badlands",
@@ -8163,8 +8163,8 @@
             "number": 90,
             "color_identity": "B",
             "cost": "{B}",
-            "rules_text": "{1}, {T}: Create a Blood token if you don't control one.\n{2}, {T}, Sacrifice a creature: Return target creature card with mana value 3 or less from your graveyard to the battlefield. Activate only as a sorcery.\n{3}: Untap Allied Mastercomputer.",
-            "flavor_text": "[i][/i]",
+            "rules_text": "{1}, {T}: Create a Blood token if you don't control one.\n{2}, {T}, Sacrifice a creature: Return target creature card with mana value 3 or less from your graveyard to the battlefield. Activate only as a sorcery.",
+            "flavor_text": "[i]\u201cI have a secret game that I'd like to play.\u201d[/i]",
             "pt": "",
             "special_text": "",
             "shape": "normal",
@@ -8174,7 +8174,7 @@
             "alias": "",
             "position": "384",
             "rotated": false,
-            "notes": "!tokens Blood TOAST<1>"
+            "notes": "!tokens Blood TOAST<1>\n3: Untap Allied Mastercomputer."
         },
         {
             "card_name": "Extrapolate",

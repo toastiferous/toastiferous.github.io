@@ -5,7 +5,7 @@
 			<name>TOAST</name>
 			<longname>Toast Crossover Cube</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-01</releasedate>
+			<releasedate>2026-12-04</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -2464,7 +2464,7 @@ At the beginning of each player&apos;s end step, draw a card if that player cast
 		</card>
 		<card>
 			<name>The Death Note</name>
-			<text>When The Death Note enters, you may destroy target creature.
+			<text>When The Death Note enters, destroy up to one target creature.
 {T}: Add {B}.</text>
 			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/135.png" num="99">TOAST</set>
 			<prop>
@@ -2730,8 +2730,8 @@ Whenever you cast a noncreature spell, Puss in Boots gains first strike and hast
 		</card>
 		<card>
 			<name>Hardwon Surefoot</name>
-			<text>Double strike, trample, haste
-Ward—Pay 4 life. (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays 4 life.)</text>
+			<text>When Hardwon Surefoot enters, he fights up to one target creature an opponent controls.
+Whenever a creature an opponent controls is dealt excess damage, Hardwon Surefoot deals that much damage to that player.</text>
 			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/150.png" num="151">TOAST</set>
 			<prop>
 				<layout>normal</layout>
@@ -2742,7 +2742,7 @@ Ward—Pay 4 life. (Whenever this creature becomes the target of a spell or abil
 				<cmc>4</cmc>
 				<colors>R</colors>
 				<coloridentity>R</coloridentity>
-				<pt>2/4</pt>
+				<pt>4/4</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -3087,7 +3087,7 @@ Escape—{2}{R}, Exile two other cards from your graveyard. (You may cast this c
 		</card>
 		<card>
 			<name>Great Chariot Cannon</name>
-			<text>Exile target nonland permanent. Its controller draws a card unless its mana value is less than or equal to your devotion to white. (Each {W} in the mana costs of permanents you control counts toward your devotion to white.)</text>
+			<text>Destroy target nonland permanent. Its controller draws a card unless its mana value is less than or equal to your devotion to white. (Each {W} in the mana costs of permanents you control counts toward your devotion to white.)</text>
 			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/170.png" num="17">TOAST</set>
 			<prop>
 				<layout>normal</layout>
@@ -3915,7 +3915,7 @@ Cycling {R}</text>
 		<card>
 			<name>Agent P</name>
 			<text>Disguise {W} (You may cast this card face down for {3} as a 2/2 creature with ward {2}. Turn it face up any time for its disguise cost.)
-When Agent P is turned face up, you may destroy target artifact or enchantment.</text>
+When Agent P is turned face up, destroy target artifact or enchantment an opponent controls.</text>
 			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/218.png" num="2">TOAST</set>
 			<prop>
 				<layout>normal</layout>
@@ -4019,8 +4019,8 @@ Undying (When this creature dies, if it had no +1/+1 counters on it, return it t
 		</card>
 		<card>
 			<name>Lorna Dane, Polaris</name>
-			<text>When Lorna Dane enters, you may destroy target artifact or enchantment.
-Whenever Lorna Dane, Polaris attacks, exile target card from a graveyard. If it was a land card, create a Treasure token. Otherwise, put a +1/+1 counter on Lorna Dane.</text>
+			<text>When Lorna Dane enters, destroy up to one target artifact or enchantment.
+Whenever Lorna Dane, Polaris attacks, exile target card from a graveyard. If it was an artifact or enchantment card, create a Treasure token. Otherwise, put a +1/+1 counter on Lorna Dane.</text>
 			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/224.png" num="199">TOAST</set>
 			<prop>
 				<layout>normal</layout>
@@ -4981,7 +4981,7 @@ Target creature you control deals damage equal to its power to another target cr
 		<card>
 			<name>Metal City Mayhem</name>
 			<text>(Choose only one page as a sorcery to add its effects.)
-When this Manuscript enters, you may return target creature to its owner&apos;s hand.
+When this Manuscript enters, return up to one target creature to its owner&apos;s hand.
 {4}{U}{U} Page 45
 At the beginning of your upkeep, create a token that&apos;s a copy of target creature you control, except it&apos;s an artifact in addition to its other types and it&apos;s not legendary.
 {2}{U} Page 212
@@ -5480,7 +5480,7 @@ When Tanuki enters, you may sacrifice another creature. If you so, search your l
 		</card>
 		<card>
 			<name>Luigi Mario</name>
-			<text>Whenever Luigi Mario enters or attacks, you may exile target card from a graveyard.
+			<text>Whenever Luigi Mario enters or attacks, exile up to one target card from a graveyard.
 When Luigi Mario dies, create a 1/1 white Spirit creature token with flying.</text>
 			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/304.png" num="23">TOAST</set>
 			<prop>
@@ -6828,8 +6828,7 @@ Sacrifice Aminata IsiSegu: Target creature gains hexproof and indestructible unt
 		<card>
 			<name>Allied Mastercomputer</name>
 			<text>{1}, {T}: Create a Blood token if you don&apos;t control one.
-{2}, {T}, Sacrifice a creature: Return target creature card with mana value 3 or less from your graveyard to the battlefield. Activate only as a sorcery.
-{3}: Untap Allied Mastercomputer.</text>
+{2}, {T}, Sacrifice a creature: Return target creature card with mana value 3 or less from your graveyard to the battlefield. Activate only as a sorcery.</text>
 			<set rarity="rare" picurl="https://toastiferous.github.io/sets/TOAST-files/img/384.png" num="90">TOAST</set>
 			<prop>
 				<layout>normal</layout>
